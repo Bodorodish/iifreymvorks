@@ -1,0 +1,26 @@
+{
+  "lab": 1,
+  "algorithm": "Метод ближайших соседей",
+  "seed": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "versions": {
+    "python": "3.13.3",
+    "numpy": "2.3.4",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2"
+  },
+  "best_params": {
+    "classification": "{'features__enabled': True, 'model__n_neighbors': 15, 'model__p': 2, 'model__weights': 'uniform', 'scale': StandardScaler()}",
+    "regression": "{'features__enabled': True, 'model__n_neighbors': 15, 'model__p': 1, 'model__weights': 'distance', 'scale': StandardScaler()}"
+  },
+  "datasets": {
+    "classification": "https://doi.org/10.24432/C5MW4Z",
+    "regression": "https://doi.org/10.24432/C5J30W"
+  },
+  "data_sha256": {
+    "uci_477.zip": "aa437bdac3ca23200258a0a58d251c0af90651aeaf7c7a07aaa714f0f9f25e2c",
+    "uci_545.zip": "fe94e42046b829de21b92b0ffb6a22774fde021328cae799faa802a14e8dbed9"
+  }
+}
